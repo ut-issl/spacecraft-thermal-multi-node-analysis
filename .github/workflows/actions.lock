@@ -12,7 +12,7 @@ workflows:
         - 'astral-sh/setup-uv@v10.4.2'
     '.github/workflows/labeler.yml':
         - 'actions/checkout@v7.0.1'
-        - 'crazy-max/ghaction-github-labeler@v6.0.0'
+        - 'crazy-max/ghaction-github-labeler@v7.0.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -29,9 +29,9 @@ dependencies:
         commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
-    'crazy-max/ghaction-github-labeler@v6.0.0':
-        ref: 'v6.0.0'
-        commit: 'sha1-548a7c3603594ec17c819e1239f281a3b801ab4d'
+    'crazy-max/ghaction-github-labeler@v7.0.0':
+        ref: 'v7.0.0'
+        commit: 'sha1-092cfbf23c7572d3b5d55be3d667ede3df412e52'
         owner_id: 1951866
         repo_id: 216050313
     'reviewdog/action-actionlint@v1.85.1':
